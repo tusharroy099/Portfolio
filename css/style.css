@@ -263,8 +263,8 @@ figure figcaption {
 	list-style: none;
 }
 #colorlib-aside .colorlib-footer ul li a {
-	color: rgba(255, 255, 255, 0.3);
-	padding: 4px;
+    color: rgb(0 0 0);
+    padding: 4px;
 }
 #colorlib-aside .colorlib-footer ul li a:hover,
 #colorlib-aside .colorlib-footer ul li a:active,
